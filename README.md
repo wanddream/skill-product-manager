@@ -7,7 +7,7 @@
 ## 目录结构
 
 ```
-interrogation/
+skill-product-manager/
 ├── SKILL.md                          # 技能核心定义（触发条件、工作流）
 ├── README.md                         # 本文件
 ├── references/                       # 参考资料
